@@ -1,0 +1,31 @@
+{
+  "name": "youtube-music-video-lyrics",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Legendas sincronizadas sobre videoclipes no YouTube Music",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "check": "npm run typecheck && npm test && npm run build",
+    "package": "npm run check && node scripts/package.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "files": [
+    "dist/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "playwright": "1.65.2",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
